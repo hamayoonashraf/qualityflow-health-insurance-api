@@ -1,0 +1,3 @@
+case_id,check,expected_status
+TC-021,malformed-json,422
+TC-022,oversized-incident-id,422

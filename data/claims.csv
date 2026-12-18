@@ -1,0 +1,7 @@
+case_id,day_offset,amount,expected_status,incident_id
+TC-009,29,1000,422,claim-day-29
+TC-010,30,1000,201,claim-day-30
+TC-011,31,1000,201,claim-day-31
+TC-012,30,10000,201,claim-exact-limit
+TC-013,30,10001,422,claim-over-limit
+TC-014,30,9999,201,claim-under-limit

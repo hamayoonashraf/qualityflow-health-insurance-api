@@ -1,0 +1,3 @@
+case_id,endpoint,limit_seconds
+TC-023,/policies/synthetic-performance-policy,2
+TC-024,/claims/synthetic-performance-claim,2

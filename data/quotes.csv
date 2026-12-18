@@ -1,0 +1,8 @@
+case_id,age,plan,expected_status,premium
+TC-001,17,Basic,422,
+TC-002,18,Basic,201,1000
+TC-003,65,Standard,201,1800
+TC-004,66,Basic,422,
+TC-005,31,Basic,201,1200
+TC-006,46,Standard,201,1500
+TC-007,56,Basic,201,1800
