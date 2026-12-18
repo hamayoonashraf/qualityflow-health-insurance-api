@@ -80,6 +80,18 @@ The suite covers local synthetic API behavior through Playwright Python APIReque
   - Data: `data/statuses.csv`, rows TC-016 through TC-019.
   - Expected: only transitions in the confirmed matrix are accepted; all others return 409.
   - Automated test: `tests/test_health_insurance_api.py::test_claim_status_transitions`
+- **TC-025 — Reject Approved to Rejected transition**
+  - Purpose: verify that an Approved claim cannot move to terminal Rejected status.
+  - Category: Negative status transition.
+  - Prerequisite: synthetic API running.
+  - Synthetic test data: `data/statuses.csv`, row TC-025.
+  - Steps:
+    1. Create a quote and policy.
+    2. File a claim and advance it to Under Review.
+    3. Advance the claim to Approved.
+    4. PATCH the claim status to Rejected.
+  - Expected result: the final PATCH returns 409 and does not change the Approved status.
+  - Automated test: `tests/test_health_insurance_api.py::test_claim_status_transitions[TC-025]`
 
 ## Security and readback
 

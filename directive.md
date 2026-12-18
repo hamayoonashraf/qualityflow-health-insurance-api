@@ -29,9 +29,11 @@ Confirmed rules include:
 
 Latest command: `python -m pytest -q`
 
-Latest result: 24 passed in 14.14 seconds.
+Latest result: 25 passed in 8.69 seconds.
 
 HTML report: `playwright-report/report.html` (pytest-html because this suite uses pytest with Playwright Python APIRequestContext).
+
+Latest suite expansion: TC-025 was added to verify that an Approved claim cannot transition to Rejected. The CSV row is `data/statuses.csv` row `TC-025`, and the pass is documented in `tests/testcases.md`.
 
 Before the approved test-harness fix, the suite produced 18 passes and 6 timeout failures. The original and reproducible rerun evidence is preserved under `failure-evidence/run-20261218-1756/` and `failure-evidence/run-20261218-1813/`. The retest is documented under `failure-evidence/run-20261218-1814/`.
 

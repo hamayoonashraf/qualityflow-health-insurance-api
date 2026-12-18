@@ -22,4 +22,4 @@
 
 ## Verified application defects
 
-No application defect was verified in the latest run. The suite passed all 20 functional, 2 security, and 2 performance API cases after the test-harness fix.
+No application defect was verified in the latest run. The suite passed 25/25, covering 21 functional/status-transition cases, 2 security payload checks, and 2 local responsiveness checks after the test-harness fix. TC-025 verified that an Approved claim cannot transition to Rejected and returned the expected 409 response.

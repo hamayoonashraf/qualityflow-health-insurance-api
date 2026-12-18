@@ -133,7 +133,7 @@ _, status_rows = load_csv("statuses.csv")
     "row", status_rows, ids=[row["case_id"] for row in status_rows]
 )
 def test_claim_status_transitions(playwright_api, row):
-    # What/Why/Expected: validate only the approved status transition paths.
+    # What/Why/Expected [TC-016 to TC-019 and TC-025]: validate approved transitions and reject unapproved transitions, including Approved -> Rejected.
     quote = create_quote(playwright_api, 40, "Basic")
     policy = create_policy(playwright_api, quote.json()["id"]).json()
     incident_date = __import__("datetime").date.fromisoformat(policy["start_date"]) + timedelta(days=30)
